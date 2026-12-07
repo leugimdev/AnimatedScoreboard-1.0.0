@@ -1,0 +1,22 @@
+# Intervalo entre os quadros, em ticks (20 ticks = 1 segundo).
+intervalo: 10
+
+# Cada título é um quadro da animação. Máximo de 32 caracteres após colorir.
+titulos:
+  - '&b&lSEU SERVIDOR'
+  - '&3&lS&b&lEU SERVIDOR'
+  - '&b&lS&3&lE&b&lU SERVIDOR'
+  - '&b&lSE&3&lU &b&lSERVIDOR'
+  - '&b&lSEU &3&lSERVIDOR'
+
+# Máximo de 15 linhas. Variáveis: {player}, {online}, {max}, {world}.
+# No Minecraft 1.8, cada linha comporta até 32 caracteres incluindo cores.
+linhas:
+  - '&7&m--------------------'
+  - '&fJogador: &b{player}'
+  - '&fMundo: &b{world}'
+  - ''
+  - '&fOnline: &a{online}&7/&a{max}'
+  - ' '
+  - '&bseuservidor.com'
+  - '&7&m--------------------'

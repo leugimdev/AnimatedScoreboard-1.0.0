@@ -1,0 +1,13 @@
+﻿name: ScoreboardAnimada
+main: com.leugim.scoreboard.ScoreboardAnimada
+version: 1.0.0
+author: LeugimDev
+commands:
+  scoreboard:
+    description: Recarrega a configuração do placar.
+    usage: /scoreboard reload
+    permission: scoreboardanimada.admin
+permissions:
+  scoreboardanimada.admin:
+    description: Permite recarregar o placar.
+    default: op
